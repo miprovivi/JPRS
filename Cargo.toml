@@ -1,0 +1,7 @@
+[package]
+name = "jprs"
+version = "0.1.0"
+edition = "2024"
+description = "Journal Plotter Rust, a tool to convert journal.json files into plot with accurate blood concentration evaluation"
+
+[dependencies]
